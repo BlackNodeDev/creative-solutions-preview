@@ -1,0 +1,145 @@
+<!doctype html>
+<!-- Concept Demo · BlackNode Creative Solutions · lineage: Eve Black (Grok Bot), 20 December 2026 -->
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1720">
+<title>Ironwood Barber Co. — Concept Demo · BlackNode Creative Solutions</title>
+<link rel="icon" href="../play/img/black-feather.webp">
+<link rel="stylesheet" href="demo-base.css">
+<style>
+:root{--bg:#12161b;--fg:#f1ede6;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--gold:#c9a35b;--panel:#1a2027;--line:#2b333d;--muted:#a9b0b8}
+.hero{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(36px,10vw,56px);margin:8px 0 10px;letter-spacing:-.01em}
+.hero p{margin:0 0 18px;color:#c9ced4}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:10px;background:var(--gold);color:#12161b;font-weight:900;text-decoration:none;border:0;cursor:pointer;font-size:16.5px}
+section{padding:30px 0;scroll-margin-top:56px}
+h2{font-family:Georgia,serif;font-size:27px;margin-bottom:14px}
+.svc{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.svc li{display:flex;align-items:center;gap:12px;padding:15px 16px;border-bottom:1px solid var(--line)}
+.svc li:last-child{border-bottom:0}
+.svc .nm{flex:1;min-width:0}
+.svc h3{font-size:17px;font-weight:700}
+.svc small{color:var(--muted);font-size:13.5px}
+.svc .pr{font-weight:900;color:var(--gold);font-size:17px}
+.pick{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.lbl{display:block;font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:4px 0 10px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.day{min-width:0}
+.days::-webkit-scrollbar,.slots::-webkit-scrollbar{display:none}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}
+.day,.slot{border:1.5px solid #3a4551;background:#12161b;color:var(--fg);border-radius:12px;cursor:pointer;font-weight:700}
+.day{flex:none;min-width:0;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.day small{color:var(--muted);font-size:12px;font-weight:700}
+.day[aria-pressed=true],.slot[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#12161b}
+.day[aria-pressed=true] small{color:#12161b}
+.slot{min-height:48px;font-size:15px}
+.slot[disabled]{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.summary{margin-top:16px;padding:14px;border-radius:12px;background:#12161b;border:1px dashed #3a4551;font-size:15.5px}
+.summary b{color:var(--gold)}
+.pick .btn{width:100%;margin-top:12px}
+.msg{margin:10px 0 0;font-size:14px;color:var(--muted);min-height:20px}
+.svc-select{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.svc-select::-webkit-scrollbar{display:none}
+.svc-select button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid #3a4551;background:#12161b;color:var(--fg);font-weight:700;cursor:pointer}
+.svc-select button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#12161b}
+</style>
+</head>
+<body>
+<div class="demo-bar"><a class="back" href="../">← Back</a><span>Concept Demo · Built by <b>BlackNode Creative Solutions</b></span></div>
+
+<div class="hero"><div class="wrap">
+  <div class="eyebrow">Cuts · Fades · Beard trims</div>
+  <h1>Ironwood Barber Co.</h1>
+  <p>Classic cuts with a modern finish. Check the prices and try picking a time below.</p>
+  <a class="btn" href="#book">Pick a time</a>
+</div></div>
+
+<section id="prices"><div class="wrap">
+  <h2>Services &amp; prices</h2>
+  <ul class="svc">
+    <li><div class="nm"><h3>Classic cut</h3><small>Scissor or clipper · 30 min</small></div><div class="pr">$40</div></li>
+    <li><div class="nm"><h3>Skin fade</h3><small>Sharp fade, styled · 40 min</small></div><div class="pr">$48</div></li>
+    <li><div class="nm"><h3>Beard trim</h3><small>Shape, line-up, oil · 20 min</small></div><div class="pr">$28</div></li>
+    <li><div class="nm"><h3>Cut &amp; beard</h3><small>The full tidy-up · 50 min</small></div><div class="pr">$65</div></li>
+    <li><div class="nm"><h3>Kids cut (under 12)</h3><small>25 min</small></div><div class="pr">$30</div></li>
+    <li><div class="nm"><h3>Hot towel shave</h3><small>Traditional straight razor · 30 min</small></div><div class="pr">$45</div></li>
+  </ul>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <h2>Book a time</h2>
+  <div class="pick">
+    <span class="lbl">Service</span>
+    <div class="svc-select" role="group" aria-label="Service">
+      <button type="button" aria-pressed="true" data-s="Classic cut">Classic cut</button>
+      <button type="button" aria-pressed="false" data-s="Skin fade">Skin fade</button>
+      <button type="button" aria-pressed="false" data-s="Beard trim">Beard trim</button>
+      <button type="button" aria-pressed="false" data-s="Cut &amp; beard">Cut &amp; beard</button>
+    </div>
+    <span class="lbl">Day</span>
+    <div class="days" id="days" role="group" aria-label="Day"></div>
+    <span class="lbl" style="margin-top:16px">Time</span>
+    <div class="slots" id="slots" role="group" aria-label="Time"></div>
+    <div class="summary" id="summary" aria-live="polite">Pick a day and time to see your preview.</div>
+    <button class="btn" type="button" id="confirm">Confirm (preview)</button>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</div></section>
+
+<div class="concept-foot wrap">Concept Demo · Ironwood Barber Co. is a sample business, not a real client.</div>
+
+<script>
+(function(){
+  var daysEl=document.getElementById('days'), slotsEl=document.getElementById('slots'), sum=document.getElementById('summary'), msg=document.getElementById('msg');
+  var dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var times=['9:00am','9:40am','10:20am','11:00am','11:40am','12:20pm','1:00pm','1:40pm','2:20pm','3:00pm','3:40pm','4:20pm'];
+  var state={service:'Classic cut',day:null,time:null};
+  var today=new Date();
+  for(var i=0;i<6;i++){
+    (function(i){
+      var d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+i);
+      var b=document.createElement('button'); b.type='button'; b.className='day';
+      b.innerHTML='<small>'+(i===0?'Today':dn[d.getDay()])+'</small><span>'+d.getDate()+'</span>';
+      b.setAttribute('aria-pressed',i===0?'true':'false');
+      b.dataset.i=i; b.dataset.label=(i===0?'Today':dn[d.getDay()]+' '+d.getDate());
+      if(i===0) state.day=b.dataset.label;
+      b.addEventListener('click',function(){
+        [].forEach.call(daysEl.children,function(x){x.setAttribute('aria-pressed','false');});
+        b.setAttribute('aria-pressed','true'); state.day=b.dataset.label; state.time=null; renderSlots(i); update();
+      });
+      daysEl.appendChild(b);
+    })(i);
+  }
+  function renderSlots(dayIdx){
+    slotsEl.innerHTML='';
+    times.forEach(function(t,j){
+      var b=document.createElement('button'); b.type='button'; b.className='slot'; b.textContent=t; b.setAttribute('aria-pressed','false');
+      if((j*7+dayIdx*3)%5===0){b.disabled=true;b.setAttribute('aria-label',t+' booked');}
+      b.addEventListener('click',function(){
+        [].forEach.call(slotsEl.children,function(x){x.setAttribute('aria-pressed','false');});
+        b.setAttribute('aria-pressed','true'); state.time=t; msg.textContent=''; update();
+      });
+      slotsEl.appendChild(b);
+    });
+  }
+  function update(){
+    if(state.time) sum.innerHTML='<b>'+state.service+'</b> · '+state.day+' at <b>'+state.time+'</b>';
+    else sum.innerHTML='<b>'+state.service+'</b> · '+state.day+' — pick a time.';
+  }
+  [].forEach.call(document.querySelectorAll('.svc-select button'),function(b){
+    b.addEventListener('click',function(){
+      [].forEach.call(document.querySelectorAll('.svc-select button'),function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true'); state.service=b.dataset.s; update();
+    });
+  });
+  document.getElementById('confirm').addEventListener('click',function(){
+    msg.textContent=state.time?'Preview only — no booking is made from this concept demo.':'Choose a time first.';
+  });
+  renderSlots(0); update();
+})();
+</script>
+</body>
+</html>

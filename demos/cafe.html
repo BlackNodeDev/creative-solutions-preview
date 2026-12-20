@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- Concept Demo · BlackNode Creative Solutions · lineage: Eve Black (Grok Bot), 20 December 2026 -->
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1720">
+<title>Harbourside Espresso — Concept Demo · BlackNode Creative Solutions</title>
+<link rel="icon" href="../play/img/black-feather.webp">
+<link rel="stylesheet" href="demo-base.css">
+<style>
+:root{--bg:#fbf7f1;--fg:#2b1f18;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--coffee:#4a3326;--cream:#f3e9dc;--terra:#b4552f}
+.hero{background:var(--coffee);color:#fff;padding:28px 0 26px}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f0c9a8}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(36px,10vw,56px);margin:8px 0 10px;font-weight:700}
+.hero p{margin:0 0 16px;color:#efe2d6;font-size:17px}
+.open{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.open i{width:9px;height:9px;border-radius:50%;background:#7ee0a8;display:block}
+.tabs-wrap{position:sticky;top:48px;z-index:50;background:var(--bg);border-bottom:1px solid #eadfD2;padding:10px 0}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1;min-width:96px;min-height:46px;border:2px solid #e3d5c4;background:#fff;border-radius:999px;font-weight:800;font-size:15.5px;color:var(--coffee);cursor:pointer}
+.tab[aria-selected=true]{background:var(--coffee);border-color:var(--coffee);color:#fff}
+.menu{padding:18px 0 8px}
+.panel[hidden]{display:none}
+.item{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed #e3d5c4}
+.item .txt{flex:1;min-width:0}
+.item h3{font-size:17.5px}
+.item p{margin:3px 0 0;color:#6b5a4e;font-size:14.5px}
+.item .price{font-weight:900;font-size:17px;color:var(--terra);white-space:nowrap}
+.badge{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px;background:#f6dfcf;color:#8a3d1d;vertical-align:middle}
+.hours{margin:22px 0 10px;background:#fff;border:1px solid #eadfD2;border-radius:18px;padding:18px}
+.hours h2{font-family:Georgia,serif;font-size:24px;margin-bottom:10px}
+.hours dl{display:grid;grid-template-columns:1fr auto;gap:8px 12px;margin:0}
+.hours dt{font-weight:700}
+.hours dd{margin:0;color:#5b4a3f}
+.note{font-size:13.5px;color:#7a685b;margin:12px 0 0}
+</style>
+</head>
+<body>
+<div class="demo-bar"><a class="back" href="../">← Back</a><span>Concept Demo · Built by <b>BlackNode Creative Solutions</b></span></div>
+
+<div class="hero"><div class="wrap">
+  <div class="eyebrow">Coffee · Brunch · Bakes</div>
+  <h1>Harbourside Espresso</h1>
+  <p>Small-batch coffee and fresh food by the water. Menu below, easy to read on your phone.</p>
+  <span class="open"><i></i>Open today · 6:30am – 2:30pm</span>
+</div></div>
+
+<div class="tabs-wrap"><div class="wrap"><div class="tabs" role="tablist" aria-label="Menu categories">
+  <button class="tab" role="tab" id="t-coffee" aria-controls="p-coffee" aria-selected="true">Coffee</button>
+  <button class="tab" role="tab" id="t-food" aria-controls="p-food" aria-selected="false" tabindex="-1">Food</button>
+  <button class="tab" role="tab" id="t-specials" aria-controls="p-specials" aria-selected="false" tabindex="-1">Specials</button>
+</div></div></div>
+
+<main class="menu"><div class="wrap">
+  <div class="panel" role="tabpanel" id="p-coffee" aria-labelledby="t-coffee">
+    <div class="item"><div class="txt"><h3>Flat white</h3><p>Double shot, silky milk.</p></div><div class="price">$5.00</div></div>
+    <div class="item"><div class="txt"><h3>Latte</h3><p>Classic, with latte art.</p></div><div class="price">$5.00</div></div>
+    <div class="item"><div class="txt"><h3>Cappuccino</h3><p>Chocolate dusting on top.</p></div><div class="price">$5.00</div></div>
+    <div class="item"><div class="txt"><h3>Long black</h3><p>Bold and smooth.</p></div><div class="price">$4.50</div></div>
+    <div class="item"><div class="txt"><h3>Iced latte</h3><p>Over ice, cold milk.</p></div><div class="price">$6.00</div></div>
+    <div class="item"><div class="txt"><h3>Chai latte</h3><p>Spiced, lightly sweet.</p></div><div class="price">$5.50</div></div>
+    <div class="item"><div class="txt"><h3>Hot chocolate</h3><p>Rich and creamy.</p></div><div class="price">$5.50</div></div>
+  </div>
+  <div class="panel" role="tabpanel" id="p-food" aria-labelledby="t-food" hidden>
+    <div class="item"><div class="txt"><h3>Smashed avo on sourdough</h3><p>Feta, chilli flakes, lemon.</p></div><div class="price">$16.00</div></div>
+    <div class="item"><div class="txt"><h3>Big brekkie</h3><p>Eggs, bacon, tomato, mushrooms, toast.</p></div><div class="price">$22.00</div></div>
+    <div class="item"><div class="txt"><h3>Banana bread</h3><p>Toasted, with butter.</p></div><div class="price">$7.50</div></div>
+    <div class="item"><div class="txt"><h3>Ham &amp; cheese croissant</h3><p>Warmed, with relish.</p></div><div class="price">$9.50</div></div>
+    <div class="item"><div class="txt"><h3>Grain bowl</h3><p>Roast veg, chickpeas, tahini. <span class="badge">VG</span></p></div><div class="price">$17.00</div></div>
+  </div>
+  <div class="panel" role="tabpanel" id="p-specials" aria-labelledby="t-specials" hidden>
+    <div class="item"><div class="txt"><h3>Harbour breakfast combo <span class="badge">Popular</span></h3><p>Any coffee with banana bread.</p></div><div class="price">$11.00</div></div>
+    <div class="item"><div class="txt"><h3>Weekend pancakes</h3><p>Buttermilk stack, berries, maple.</p></div><div class="price">$18.00</div></div>
+    <div class="item"><div class="txt"><h3>Mango iced matcha</h3><p>Seasonal, while it lasts.</p></div><div class="price">$7.50</div></div>
+  </div>
+
+  <div class="hours">
+    <h2>Opening hours</h2>
+    <dl>
+      <dt>Monday – Friday</dt><dd>6:30am – 2:30pm</dd>
+      <dt>Saturday</dt><dd>7:00am – 2:00pm</dd>
+      <dt>Sunday</dt><dd>7:00am – 1:00pm</dd>
+    </dl>
+    <p class="note">Sample hours and prices for this concept demo.</p>
+  </div>
+</div></main>
+
+<div class="concept-foot wrap">Concept Demo · Harbourside Espresso is a sample business, not a real client.</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){
+    tabs.forEach(function(x){
+      var on=x===t;
+      x.setAttribute('aria-selected',on?'true':'false');
+      x.tabIndex=on?0:-1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t);});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];select(n);n.focus();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
